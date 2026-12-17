@@ -1,4 +1,4 @@
-const email = 'vigneshwaran@tokenly.in'
+const email = 'b@tokenly.in'
 const whatsapp = '919789729792'
 const phoneDisplay = '+91 97897 29792'
 const name = 'Tokenly'
